@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+	<listeners>
+		<listener class-name="district.RetryListener"></listener>
+	</listeners>
+
+	<test thread-count="5" name="Test">
+		<parameter name="username" value="Admin"></parameter>
+		<parameter name="password" value="admin@123"></parameter>
+		<!-- <groups>
+  <run>
+  <include name="sanity"></include>
+  <include name="smoke"></include>
+  
+  </run>
+  
+  </groups>> -->
+
+		<classes>
+			<class name="district.DistrictTest"></class>
+		</classes>
+
+	</test> <!--
+	Test -->
+</suite> <!--
+Suite -->
+
